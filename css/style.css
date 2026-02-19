@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding:0;
+}
+main{
+    height: ;
+}
+ h1 {
+        font-family: 'Georgia', serif;
+        font-size: 36px;
+        color: #ffffff;
+        text-align: center;
+        background: linear-gradient (to right, #ff4500, #ffcc00);
+        border: 5px double #ffcc00;
+        border-radius: 15px;
+        padding: 15px;
+        margin: 20px auto;
+        width: 80%;
+        text-shadow: 2px 2px 4px rgba (0, 0, 0, 0.5);
+        box-shadow: 0px 4px 8px rgba (0, 0, 0, 0.2);
+        position: relative;
+        overflow: hidden;
+ }
+     h1::before {
+        content:"🎁";
+        font-size: 36px;
+        position: absolute;
+        top: 10px;
+        left: 15px;
+        animation: spin 3s linear infinite;
+     }
+        h1::after {
+        content: "🎄";
+        font-size: 36px;
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        animation: spin 3s linear infinite reverse;
+        }
+        @keyframes spin {
+        0% {
+        transform: rotate (odeg) ;
+        }
+        100% {
+        transform: rotate(360deg);
+        }
+    }
+    .container{
+        background-color: lightblue;
+        height: 800px;
+        margin: 0 auto;
+    }
+    h1{
+        background: linear-gradient(to bottom right, rgb(238, 119, 8), rgb(241, 192, 84));
+    }
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        background: linear-gradient(to right, #86c5da, #a3d6f3);
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        justify-content: center;
+        
+    }
+    li{
+        justify-content: center;
+        display: inline;
+    }
+        nav ul li a {
+        text-decoration:none;
+        font-size: 18px;
+        font-weight: bold;
+        color: #3b5998;
+        padding: 10px 20px;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        text-align: center;
+        }
+        nav ul li a:hover {
+        background-color: #ffcc00;
+        color: #ffffff;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.3);
+        transform: scale(1.1);
+    
+        }
+        nav ul li a:active {
+        background-color:#ffa500;
+        box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.3);
+        }
+        h2 {
+            font-family: 'Verdana', sans-serif;
+            font-size: 24px;
+            color: #3b5998;
+            text-align: center;
+            text-indent: 5px;
+            background: linear-gradient(to right, #86c5da, #a3d6f3);
+            border: 3px solid #3b5998;
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 2px 2px 8px rgba (0, 0, 0, 0.2);
+            position: relative;
+        }
+            h2::before{
+            content: "⭐";
+            color: #ffcc00;
+            font-size: 28px;
+            position: absolute;
+            Left: -10px;
+            top: -5px;
+            }
+            h2::after {
+            content: " ⭐";
+            color: #ffcc00;
+            font-size: 28px;
+            position: absolute;
+            right: -10px;
+            top: -5px;
+            }
+            p{
+                font-size: 18px;
+                word-spacing: 5px;
+                line-height: 25px;
+            }
+        .img1{ 
+            height:300px;
+            width: 500px;
+            margin-top: auto;
+        }
+        .img2{ 
+            height:300px;
+            width: 500px;
+            margin-top: auto;
+        }
+        .img3{ 
+            height:300px;
+            width: 500px;
+            margin-top: auto;
+        }
+        
+        section{
+            float: left;
+            width:633px;
+            height:500px;
+            background-color: white;
+        }
+        footer{
+            background-color: lightblue;
+            color: #ffffff;
+            text-align: center;
+            height:300px;
+        }
